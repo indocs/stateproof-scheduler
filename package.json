@@ -1,0 +1,20 @@
+{
+  "name": "stateproof-scheduler",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A low-latency on-chain task scheduler with deterministic timing guarantees.",
+  "scripts": {
+    "format": "echo Formatting...",
+    "build": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.ts --network localhost"
+  },
+  "devDependencies": {
+    "ethers": "^5.7.0",
+    "typescript": "^5.5.0",
+    "ts-node": "^10.9.1",
+    "dotenv": "^16.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^3.1.0",
+    "hardhat": "^2.14.0"
+  }
+}
